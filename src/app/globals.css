@@ -1,0 +1,13 @@
+/* src/app/globals.css */
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Custom styles jika diperlukan */
+.container {
+  max-width: 1200px;
+}
+
+.prose {
+  max-width: 65ch;
+}
